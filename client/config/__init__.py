@@ -31,10 +31,44 @@ else:
         APP_VERSION = "v1.0.0"
         UPDATE_SERVER_URL = os.environ.get("PI_UPDATE_SERVER", "").rstrip("/")
         AUTO_CHECK_UPDATE = bool(UPDATE_SERVER_URL)
-        # 2026-06-29 修复：兜底 Config 缺少 MACHINE_DEPT_MAP，
-        # 防止打包后 utils.machine_id 调用 Config.MACHINE_DEPT_MAP 时崩溃
+        # 2026-06-29 修复：兜底 Config 缺少 MACHINE_DEPT_MAP / DEPARTMENT_DB_CONFIG，
+        # 防止打包后 utils.machine_id 调用 Config.MACHINE_DEPT_MAP、
+        # auth.py 读取 Config.DEPARTMENT_DB_CONFIG 填充部门下拉时崩溃/为空
         MACHINE_DEPT_MAP = {}
-        DEPARTMENT_DB_CONFIG = {}
+        DEPARTMENT_DB_CONFIG = {
+            "S": {
+                "name": "S - 部门 S",
+                "db_name": "pi_manager_S",
+                "db_host": "localhost",
+                "db_port": 3306,
+                "db_user": "",
+                "db_password": ""
+            },
+            "W": {
+                "name": "W - 部门 W",
+                "db_name": "pi_manager_W",
+                "db_host": "localhost",
+                "db_port": 3306,
+                "db_user": "",
+                "db_password": ""
+            },
+            "M": {
+                "name": "M - 部门 M",
+                "db_name": "pi_manager_M",
+                "db_host": "localhost",
+                "db_port": 3306,
+                "db_user": "",
+                "db_password": ""
+            },
+            "D": {
+                "name": "D - 部门 D",
+                "db_name": "pi_manager_D",
+                "db_host": "localhost",
+                "db_port": 3306,
+                "db_user": "",
+                "db_password": ""
+            }
+        }
         DB_HOST = "localhost"
         DB_PORT = 3306
         DB_USER = "pi_user"
