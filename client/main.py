@@ -3582,7 +3582,7 @@ class MainWindow(QMainWindow):
         if HAS_WEB_CONTAINER:
             # Web 容器：加载 Vue 前端
             from config import Config
-            remote_url = getattr(Config, 'WEB_FRONTEND_URL', 'http://127.0.0.1:8000')
+            remote_url = getattr(Config, 'WEB_FRONTEND_URL', 'http://127.0.0.1:5173')
             self._web_view = WebContainerView(remote_url, self)
             layout.addWidget(self._web_view)
         else:
