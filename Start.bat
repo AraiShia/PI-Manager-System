@@ -64,8 +64,8 @@ start "" py main.py
 echo.
 echo ======================================
 echo    Started!
-echo    Backend: http://localhost:8000
-echo    API Docs: http://localhost:8000/docs
+echo    Backend: http://127.0.0.1:8000
+echo    API Docs: http://127.0.0.1:8000/docs
 echo ======================================
 echo.
 echo Press any key to exit...
