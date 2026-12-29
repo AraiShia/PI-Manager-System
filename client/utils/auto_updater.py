@@ -1,6 +1,6 @@
 """
 自动更新检查模块
-对接 https://updates.example.invalid API
+更新服务地址由 PI_UPDATE_SERVER 指定
 与 main.py 中的 check_for_updates() 逻辑保持一致
 
 🔧 2026-06-29 重写：原实现调用 GitHub API，不符合更新服务 API 规范

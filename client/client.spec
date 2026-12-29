@@ -43,10 +43,7 @@ hiddenimports += collect_submodules('web_container')
 # PySide6 数据文件
 datas = []
 
-# 收集配置文件
-config_dir = os.path.join(client_dir, 'config')
-if os.path.exists(config_dir):
-    datas.append((config_dir, 'config'))
+# config 包已通过 hiddenimports 收集，勿将本机用户设置打入发行包。
 version_path = os.path.join(client_dir, 'version.json')
 if os.path.exists(version_path):
     datas.append((version_path, '.'))

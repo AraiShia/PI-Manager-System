@@ -211,4 +211,4 @@ def save_exchange_rate(rate):
 
 def get_frontend_url():
     """获取前端 Web 服务地址"""
-    return get_setting("frontend_url", "http://127.0.0.1:5173")
+    return get_setting("frontend_url", os.environ.get("PI_FRONTEND_URL", "http://127.0.0.1:5173"))

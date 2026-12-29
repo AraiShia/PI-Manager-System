@@ -3,6 +3,7 @@ import os
 
 class Config:
     API_BASE_URL = os.environ.get("PI_API_URL", "http://127.0.0.1:8000")
+    WEB_FRONTEND_URL = os.environ.get("PI_FRONTEND_URL", "http://127.0.0.1:5173")
 
     # 自动更新配置
     APP_VERSION = "v1.0.1.5"  # 客户端版本号
